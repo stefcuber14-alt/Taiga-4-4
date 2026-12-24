@@ -1,0 +1,8 @@
+{
+  "appId": "com.stefcuber.taiga4x4",
+  "appName": "Taiga 4x4",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
