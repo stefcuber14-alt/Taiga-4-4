@@ -1,4 +1,4 @@
-const CACHE="taiga-pwa-v1";
+const CACHE="taiga-pwa-v2";
 const CORE=["./","./index.html","./manifest.webmanifest","./icons/taiga-192.svg","./icons/taiga-512.svg"];
 self.addEventListener("install",event=>{event.waitUntil((async()=>{
  const c=await caches.open(CACHE);
